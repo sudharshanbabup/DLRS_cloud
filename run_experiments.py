@@ -1,15 +1,7 @@
 """
 run_experiments.py
 ==================
-Runs ALL simulation experiments for the DLRS-Cloud paper and saves
-results to CSV files in the results/ directory.
 
-Estimated runtime: 20-50 minutes on a single CPU core.
-
-Usage:
-    python run_experiments.py [--quick]
-
-    --quick  : Use fewer seeds and episodes (for a fast test run, ~5 min)
 
 Experiments run:
     1. LSTM training curves
