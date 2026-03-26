@@ -1,9 +1,5 @@
 # DLRS-Cloud: Deep Reinforcement Learning with LSTM-Based Workload Prediction for Adaptive Resource Scheduling in Heterogeneous Cloud Clusters
 
-[![Language](https://img.shields.io/badge/Language-Python-blue)]()
-[![Journal](https://img.shields.io/badge/Journal-Cluster%20Computing%2C%20Springer-orange)]()
-[![License](https://img.shields.io/badge/License-Unlicensed-lightgrey)]()
-
 ## 📄 About
 
 **DLRS-Cloud** is a proactive scheduling framework that couples a **two-layer Long Short-Term Memory (LSTM) workload predictor** with a **Proximal Policy Optimisation (PPO) deep reinforcement learning (DRL) agent** for efficient job scheduling across heterogeneous cloud clusters.
@@ -137,41 +133,6 @@ Research_cluster/
 
 ---
 
-## 📈 Figures
 
-
-| Figure | Description |
-|--------|-------------|
-| Fig 1  | Workload prediction accuracy |
-| Fig 2–5 | Scheduling performance comparisons |
-| Fig 6–8 | Energy and SLA analysis |
-| Fig 9–10 | Ablation study results |
-| Fig 11 | Scalability analysis |
-
----
-
-## 📖 Citation
-
-If you find this work useful, please cite:
-
-```bibtex
-@article{dlrs-cloud2026,
-  title     = {DLRS-Cloud: Deep Reinforcement Learning with LSTM-Based
-               Workload Prediction for Adaptive Resource Scheduling in
-               Heterogeneous Cloud Clusters},
-  author    = {Sudharshanbabu, P.},
-  journal   = {Cluster Computing},
-  publisher = {Springer},
-  year      = {2026}
-}
-```
-
----
-
-## 🤝 Acknowledgements
-
-We thank the reviewers and collaborators who provided valuable feedback during the development of this work.
-
----
 
 **Author:** [@sudharshanbabup](https://github.com/sudharshanbabup)
